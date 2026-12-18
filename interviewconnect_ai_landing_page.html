@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243d">
+<title>InterviewConnect AI | Find Your Opportunity</title>
+<style>
+:root{--navy:#10243d;--blue:#2563eb;--sky:#eaf2ff;--ink:#172033;--muted:#64748b;--line:#e5eaf1;--green:#15803d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#f6f8fc;line-height:1.5}
+.wrap{width:min(100% - 32px,720px);margin:auto}
+header{background:var(--navy);color:white;padding:18px 0 54px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:.1px}
+.logo{width:38px;height:38px;border-radius:12px;background:#24466c;display:grid;place-items:center;font-size:20px}
+.hero{padding-top:42px}
+.pill{display:inline-block;background:#173e35;color:#baf7d0;border:1px solid #28624e;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.5px}
+h1{font-size:clamp(34px,8vw,52px);line-height:1.08;margin:18px 0 14px;letter-spacing:-1.5px}
+.hero p{color:#d5e2f1;font-size:16px;max-width:540px;margin:0}
+main{margin-top:-28px;padding-bottom:40px}
+.panel{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 12px 34px rgba(16,36,61,.08)}
+.intro{font-size:14px;color:var(--muted);margin:0 0 18px}
+.cards{display:grid;gap:14px}
+.card{border:1px solid var(--line);border-radius:17px;padding:19px}
+.icon{width:44px;height:44px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:23px}
+.card h2{font-size:20px;margin:13px 0 5px}
+.card p{font-size:14px;color:var(--muted);margin:0 0 16px}
+.btn{display:flex;align-items:center;justify-content:center;text-decoration:none;background:var(--blue);color:white;padding:14px 16px;border-radius:12px;font-weight:750;min-height:50px}
+.btn.secondary{background:var(--navy)}
+.note{margin-top:18px;padding:14px;border-radius:13px;background:#f0fdf4;color:#166534;font-size:13px}
+section.info{padding:28px 2px 8px}
+section.info h2{font-size:20px;margin:0 0 12px}
+.steps{display:grid;gap:10px}
+.step{display:flex;gap:12px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:13px;padding:13px}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#eaf2ff;color:#1d4ed8;display:grid;place-items:center;font-weight:800;font-size:13px}
+.step strong{display:block;font-size:14px}
+.step span{font-size:13px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px 0 32px}
+footer strong{color:var(--navy)}
+@media(min-width:600px){.cards{grid-template-columns:1fr 1fr}.panel{padding:28px}.hero{padding-top:52px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><div class="logo">💼</div><span>InterviewConnect AI</span></div>
+    <div class="hero">
+      <span class="pill">FREE REGISTRATION</span>
+      <h1>Your Career.<br> Your Opportunity.</h1>
+      <p>Connecting freshers and job seekers with employers for online interviews and office-based job opportunities.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="panel">
+    <p class="intro">Choose the registration that matches you. It only takes a few minutes to submit your details.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">👤</div>
+        <h2>I'm a Candidate</h2>
+        <p>Looking for your first job or a new opportunity? Register your profile so we can consider you for relevant openings.</p>
+        <a class="btn" href="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfFKhvHogXFArGkMvvp_njlkWJ52hxNeksCqf4liAcU6pDNfw/viewform" target="_blank" rel="noopener">Candidate Registration →</a>
+      </article>
+      <article class="card">
+        <div class="icon">🏢</div>
+        <h2>I'm an Employer</h2>
+        <p>Looking for candidates? Share your company and vacancy details for review by the InterviewConnect AI team.</p>
+        <a class="btn secondary" href="https://docs.google.com/forms/u/0/d/e/1FAIpQLSevtwEwo2PiG82fLu81-nqtKDkJhupPdqpql-_cuxdbIQYwPg/viewform" target="_blank" rel="noopener">Employer Registration →</a>
+      </article>
+    </div>
+    <div class="note"><strong>Registration is free.</strong> Submitting a form does not guarantee a job or placement. Employers and vacancies are subject to verification. Never pay anyone promising a job offer.</div>
+  </div>
+  <section class="info">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><strong>Register</strong><span>Submit your candidate profile or employer details through the relevant form.</span></div></div>
+      <div class="step"><div class="num">2</div><div><strong>Review and verification</strong><span>Candidate profiles are reviewed and employer details and vacancies are checked.</span></div></div>
+      <div class="step"><div class="num">3</div><div><strong>Connect</strong><span>Suitable candidates may be contacted about relevant interview opportunities.</span></div></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><strong>InterviewConnect AI</strong><br>Connecting people with opportunities.</footer>
+</body>
+</html>
